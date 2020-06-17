@@ -1,4 +1,3 @@
 ### BIENVENIDOS A LA PAGINA DEL EQUIPO#6 ¡ODIN!
 
 ## DIAGRAMA ESQUEMA DE PESCADO
-[[https://drive.google.com/drive/u/0/folders/1YZioG5hBcm2ZdUc1gFgLKJG-Dcn8K5Hu]]
