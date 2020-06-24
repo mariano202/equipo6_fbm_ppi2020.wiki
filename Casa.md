@@ -14,10 +14,6 @@ proceso que se debe llevar,generando situaciones que entorpecen y complican el p
 solo para la victima si no también al victimario.</p>
 ## IDENTIFICACION DE INTERESADOS
 ![INTERESADOS](https://user-images.githubusercontent.com/66437071/85610022-3a334700-b61c-11ea-931a-313f29eb60b8.png)
-## VISION DEL PRODUCTO
-**Es un servicio para las instituciones educativas o entidades que puedan necesitar una acción inmediata de problemas, el aplicativo  tiene como función la notificación oportuna de problemas para así ayudar a las entidades en la correcta toma de decisiones y una recolecta de problemas para esto se creará el aplicativo llamado odin el cual es una aplicación basado en el sistema de notificación y recolecta de información y multimedia que ayudará a la entidades a tomar acciones inmediatas para llegar a la solución del problema presente a diferencia de otras aplicaciones que para redactar una queja es larga y tediosa, nuestro servicio se enfoca más en que el aplicativo sea lo más sencillo posible a nivel de manejo y no sea una experiencia tediosa ni compleja.**
-
-
 ## VISION DEL PRODUCTO 
 ![](https://user-images.githubusercontent.com/66437071/85603316-db6acf00-b615-11ea-9afa-0d5332b49698.png)
 ## VALIDACION DE USUARIO
