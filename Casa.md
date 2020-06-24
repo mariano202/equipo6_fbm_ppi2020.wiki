@@ -7,6 +7,6 @@ mune aqui 🧛‍♀️
 ![INTERESADOS](https://user-images.githubusercontent.com/66437071/85610022-3a334700-b61c-11ea-931a-313f29eb60b8.png)
 
 ## VALIDACION DE USUARIO
-![🎮 ](https://user-images.githubusercontent.com/66319917/85607666-f2abbb80-b619-11ea-9724-5ebd75c6eb37.png) 
+![🎮 ](https://user-images.githubusercontent.com/66319917/85609443-afeae300-b61b-11ea-8d6e-7b21b9dc9a6d.png) 
 ## VISION DEL PRODUCTO 
 ![](https://user-images.githubusercontent.com/66437071/85603316-db6acf00-b615-11ea-9afa-0d5332b49698.png)
