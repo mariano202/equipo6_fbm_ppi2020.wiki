@@ -12,9 +12,13 @@ información se difama o se falsifican por miedo u otros Factores, ya que en el 
 lo ocurrido no se pueden verificar los hechos o acciones se genera una fluctuacion en el 
 proceso que se debe llevar,generando situaciones que entorpecen y complican el proceso no 
 solo para la victima si no también al victimario.</p>
+
 ## IDENTIFICACION DE INTERESADOS
+
 ![INTERESADOS](https://user-images.githubusercontent.com/66437071/85610022-3a334700-b61c-11ea-931a-313f29eb60b8.png)
+
 ## VISION DEL PRODUCTO 
 ![](https://user-images.githubusercontent.com/66437071/85603316-db6acf00-b615-11ea-9afa-0d5332b49698.png)
+
 ## VALIDACION DE USUARIO
 ![🎮 ](https://user-images.githubusercontent.com/66319917/85609443-afeae300-b61b-11ea-8d6e-7b21b9dc9a6d.png) 
