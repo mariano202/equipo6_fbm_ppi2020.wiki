@@ -22,4 +22,3 @@ solo para la victima si no también al victimario.</p>
 
 ## VALIDACION DE USUARIO
 ![cuadro](https://user-images.githubusercontent.com/66319917/86367113-32d5f400-bc41-11ea-8cf9-ebdba3f6d970.png)
-![🎮 ](https://user-images.githubusercontent.com/66319917/85609443-afeae300-b61b-11ea-8d6e-7b21b9dc9a6d.png) 
