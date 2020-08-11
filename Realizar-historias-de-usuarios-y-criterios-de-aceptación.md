@@ -1,0 +1,1 @@
+[IDR.xlsx](https://github.com/mariano202/equipo6_fbm_ppi2020/files/5054500/IDR.xlsx)
