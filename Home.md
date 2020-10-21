@@ -2,6 +2,6 @@
 # "*¡ODIN!*"🥇 
 
 ## INTEGRANTES
-### Daniela munera bejarano
-### Maicol leandro uran serna
-### Mariano noreña cordoba
+### Daniela Munera Bejarano
+### Maicol Leandro Uran serna
+### Mariano Noreña Cordoba
