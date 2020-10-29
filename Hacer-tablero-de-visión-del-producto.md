@@ -1,2 +1,2 @@
 ## VISION DEL PRODUCTO 
-![](https://user-images.githubusercontent.com/66319917/88248436-d1fd7280-cc66-11ea-936a-dfd1ffaefd83.png)
+![duque](https://user-images.githubusercontent.com/66437071/97635323-27cf7c80-1a05-11eb-9fd0-1d0cf4475c01.png)
